@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.25">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <header>
+            <h3>Contáctanos</h3>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="modulos.html">Módulos</a>
+                <a href="horario.html">Horarios</a>
+                <a href="contacto.html" class="activo4">Contacto</a>
+            </nav>
+        </header>
+        <section class="tarjeta4">
+            <h3>Formulario de contacto</h3>
+            <form id="formulario-contacto">
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" name="nombre_estudiante" required placeholder="Ej. Vanessa Aguilar">
+                </div>
+                <div class="form-group">
+                    <label for="correo">Correo Institucional (...@est.ucenm.edu.hn):</label>
+                    <input type="text" id="correo" name="correo_electronico" required placeholder="223450054@est.ucenm.edu.hn">
+                </div>    
+                <div class="form-group">
+                    <label for="mensaje">Mensaje ó Comentario:</label>
+                    <textarea id="mensaje" name="mensaje_consulta" required rows="5" placeholder="Escribe tu mensaje aquí..."></textarea>
+                </div>
+                <button type="submit">Enviar Mensaje</button>
+            </form>
+        </section>    
+        <footer>
+            <p>Universidad Cristiana Evangélica Nuevo Milenio (UCENM) // SRC 2026</p>
+        </footer>
+    </main>
+</body>
+</html>
